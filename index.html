@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApotekRaudha</title>
+
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+
+        <div class="container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+
+                <img src="gambar/logoapotek.png"
+                    alt="Logo Apotek"
+                    class="logo">
+
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse align-items-center"
+                id="navbarNav">
+
+                <!-- MENU NAVBAR -->
+                <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                    <!-- HOME -->
+                    <li class="nav-item me-lg-4">
+
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+
+                    </li>
+
+                    <!-- PRODUK -->
+                    <li class="nav-item me-lg-4">
+
+                        <a class="nav-link" href="Produk.html">
+                            Produk
+                        </a>
+
+                    </li>
+
+                    <!-- PROMO -->
+                    <li class="nav-item me-lg-4">
+
+                        <a class="nav-link" href="promo.html">
+                            Promo
+                        </a>
+
+                    </li>
+
+                    <!-- KONSULTASI -->
+                    <li class="nav-item me-lg-4">
+
+                        <a class="nav-link" href="konsultasi.html">
+                            Konsultasi
+                        </a>
+
+                    </li>
+
+                    <!-- KONTAK -->
+                    <li class="nav-item me-lg-4">
+
+                        <a class="nav-link" href="kontak.html">
+                            Kontak
+                        </a>
+
+                    </li>
+
+                    <!-- KERANJANG -->
+                    <li class="nav-item d-flex align-items-center me-lg-5">
+
+                        <i class="bi bi-cart me-2"></i>
+
+                        <a class="nav-link p-0"
+                            href="keranjang.html">
+
+                            Keranjang
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+                <!-- BUTTON -->
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+
+                    <!-- MASUK -->
+                    <a href="daftar.html"
+                        class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                        Masuk
+
+                    </a>
+
+                    <!-- DAFTAR -->
+                    <a href="daftar.html"
+                        class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                        Daftar
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="container hero-section">
+
+        <div class="row align-items-center min-vh-100">
+
+            <!-- HERO KIRI -->
+            <div class="col-lg-6 text-center text-lg-start">
+
+                <!-- JUDUL -->
+                <h1 class="display-2 fw-bold gradient-text">
+                    ApotekDigital
+                </h1>
+
+                <!-- DESKRIPSI -->
+                <p class="small mt-4 text-secondary">
+
+                    Satu aplikasi untuk semua kemudahan dalam mengontrol
+                    kesehatan diri anda mulai dari obat-obatan yang lengkap
+                    serta konsultasi bersama dokter terpercaya!
+
+                </p>
+
+                <!-- BINTANG -->
+                <div class="text-warning fs-3">
+                    ★★★★★
+                </div>
+
+                <!-- BUTTON -->
+                <div class="mt-4">
+
+                    <button class="btn btn-primary btn-lg px-4 py-3 rounded-4 shadow-sm"
+                        data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+
+                        <i class="bi bi-lightning-charge-fill me-2"></i>
+
+                        Coba Konsultasi Gratis
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- HERO KANAN -->
+            <div class="col-lg-6 text-center mt-5 mt-lg-0">
+
+                <img src="gambar/gambar.png"
+                    alt="Hero Image"
+                    class="img-fluid hero-img">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="py-5"
+        style="background-color: #f8fbff;">
+
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="text-center mb-5">
+
+                <h1 class="fw-bold text-primary display-5">
+                    Tentang Kami
+                </h1>
+
+                <p class="text-secondary fs-6">
+                    Solusi kesehatan modern untuk keluarga Indonesia
+                </p>
+
+            </div>
+
+            <div class="row align-items-center">
+
+                <!-- GAMBAR -->
+                <div class="col-lg-6 text-center mb-4 mb-lg-0">
+
+                    <img src="gambar/apotek.aboutUS.png"
+                        alt="Tentang Kami"
+                        class="img-fluid rounded-5 shadow-lg"
+                        style="max-width: 90%;">
+
+                </div>
+
+                <!-- CONTENT -->
+                <div class="col-lg-6">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4">
+
+                        <!-- JUDUL -->
+                        <h2 class="fw-bold text-dark mb-3 fs-3">
+                            ApotekRaudha
+                        </h2>
+
+                        <!-- PARAGRAF -->
+                        <p class="text-secondary small"
+                            style="line-height: 1.8;">
+
+                            ApotekRaudha hadir sebagai solusi kesehatan digital modern
+                            yang membantu masyarakat mendapatkan obat-obatan berkualitas,
+                            layanan konsultasi terpercaya, serta informasi kesehatan
+                            secara cepat dan mudah.
+
+                        </p>
+
+                        <!-- PARAGRAF -->
+                        <p class="text-secondary small"
+                            style="line-height: 1.8;">
+
+                            Dengan pelayanan profesional dan sistem yang praktis,
+                            kami berkomitmen memberikan pengalaman terbaik untuk menjaga
+                            kesehatan anda dan keluarga setiap hari.
+
+                        </p>
+
+                        <!-- FITUR -->
+                        <div class="row mt-4">
+
+                            <!-- FITUR 1 -->
+                            <div class="col-4 text-center">
+
+                                <div class="bg-primary text-white rounded-4 p-3 shadow-sm">
+
+                                    <i class="bi bi-capsule-pill fs-1"></i>
+
+                                </div>
+
+                                <h6 class="mt-2 fw-bold small">
+                                    Obat Lengkap
+                                </h6>
+
+                            </div>
+
+                            <!-- FITUR 2 -->
+                            <div class="col-4 text-center">
+
+                                <div class="bg-primary text-white rounded-4 p-3 shadow-sm">
+
+                                    <i class="bi bi-heart-pulse fs-1"></i>
+
+                                </div>
+
+                                <h6 class="mt-2 fw-bold small">
+                                    Konsultasi
+                                </h6>
+
+                            </div>
+
+                            <!-- FITUR 3 -->
+                            <div class="col-4 text-center">
+
+                                <div class="bg-primary text-white rounded-4 p-3 shadow-sm">
+
+                                    <i class="bi bi-truck fs-1"></i>
+
+                                </div>
+
+                                <h6 class="mt-2 fw-bold small">
+                                    Pengiriman
+                                </h6>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERI DOKTER -->
+
+    <section class="py-5"
+        style="background: linear-gradient(180deg,#f4f9ff 0%,#ffffff 100%);">
+
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="text-center mb-5">
+
+                <span class="badge rounded-pill px-4 py-2 mb-3"
+                    style="background-color:#eaf2ff; color:#0d6efd; font-size:14px;">
+
+                    Dokter Profesional
+
+                </span>
+
+                <h2 class="fw-bold text-dark mb-3"
+                    style="font-size:2.5rem;">
+
+                    Konsultasi Dengan Dokter Terpercaya
+
+                </h2>
+
+                <p class="text-secondary mx-auto"
+                    style="max-width:680px; line-height:1.8;">
+
+                    Tim dokter ApotekRaudha siap membantu anda mendapatkan
+                    layanan kesehatan terbaik dengan cepat, aman, dan nyaman.
+
+                </p>
+
+            </div>
+
+            <!-- BARIS  -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card border-0 rounded-5 overflow-hidden h-100"
+                        style="box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+
+                        <!-- IMAGE -->
+                        <div class="position-relative">
+
+                            <img src="gambar/galeridok2.png"
+                                alt="Dokter"
+                                class="w-100"
+                                style="height:340px; object-fit:cover;">
+
+                            <!-- BADGE -->
+                            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-3">
+
+                                <span class="badge bg-white text-primary px-3 py-2 rounded-pill shadow-sm">
+
+                                    <i class="bi bi-patch-check-fill me-1"></i>
+                                    Dokter Umum
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- BODY -->
+                        <div class="card-body text-center p-4">
+
+                            <h5 class="fw-bold mb-2">
+                                dr. Maria Angelina
+                            </h5>
+
+                            <p class="text-secondary small mb-4"
+                                style="line-height:1.8;">
+
+                                Ahli konsultasi kesehatan keluarga dengan
+                                pelayanan profesional dan ramah pasien.
+
+                            </p>
+
+                            <button class="btn btn-primary rounded-pill px-4 py-2 fw-semibold shadow-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#loginModal">
+
+                                Konsultasi
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card border-0 rounded-5 overflow-hidden h-100"
+                        style="box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+
+                        <div class="position-relative">
+
+                            <img src="gambar/galeridok1.png"
+                                alt="Dokter"
+                                class="w-100"
+                                style="height:340px; object-fit:cover;">
+
+                            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-3">
+
+                                <span class="badge bg-white text-primary px-3 py-2 rounded-pill shadow-sm">
+
+                                    <i class="bi bi-patch-check-fill me-1"></i>
+                                    Spesialis
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card-body text-center p-4">
+
+                            <h5 class="fw-bold mb-2">
+                                dr. Kevin Wijaya
+                            </h5>
+
+                            <p class="text-secondary small mb-4"
+                                style="line-height:1.8;">
+
+                                Memberikan layanan konsultasi medis
+                                dengan pendekatan nyaman dan terpercaya.
+
+                            </p>
+
+                            <button class="btn btn-primary rounded-pill px-4 py-2 fw-semibold shadow-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#loginModal">
+
+                                Konsultasi
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card border-0 rounded-5 overflow-hidden h-100"
+                        style="box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+
+                        <div class="position-relative">
+
+                            <img src="gambar/galeridok4.png"
+                                alt="Dokter"
+                                class="w-100"
+                                style="height:340px; object-fit:cover;">
+
+                            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-3">
+
+                                <span class="badge bg-white text-primary px-3 py-2 rounded-pill shadow-sm">
+
+                                    <i class="bi bi-patch-check-fill me-1"></i>
+                                    Dokter Anak
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card-body text-center p-4">
+
+                            <h5 class="fw-bold mb-2">
+                                dr. Salsa Rahma
+                            </h5>
+
+                            <p class="text-secondary small mb-4"
+                                style="line-height:1.8;">
+
+                                Fokus pada pelayanan kesehatan anak dengan
+                                konsultasi yang aman dan nyaman.
+
+                            </p>
+
+                            <button class="btn btn-primary rounded-pill px-4 py-2 fw-semibold shadow-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#loginModal">
+
+                                Konsultasi
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card border-0 rounded-5 overflow-hidden h-100"
+                        style="box-shadow:0 10px 30px rgba(0,0,0,0.06);">
+
+                        <div class="position-relative">
+
+                            <img src="gambar/galeridok3.png"
+                                alt="Dokter"
+                                class="w-100"
+                                style="height:340px; object-fit:cover;">
+
+                            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-3">
+
+                                <span class="badge bg-white text-primary px-3 py-2 rounded-pill shadow-sm">
+
+                                    <i class="bi bi-patch-check-fill me-1"></i>
+                                    Konsultasi
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="card-body text-center p-4">
+
+                            <h5 class="fw-bold mb-2">
+                                dr. canva Narendra
+                            </h5>
+
+                            <p class="text-secondary small mb-4"
+                                style="line-height:1.8;">
+
+                                Siap membantu konsultasi kesehatan online
+                                dengan respon cepat setiap hari.
+
+                            </p>
+
+                        
+                            <a href="#"
+                                class="btn btn-primary rounded-pill px-4 py-2 fw-semibold"
+                                data-bs-toggle="modal"
+                                data-bs-target="#loginModal">
+
+                                Konsultasi
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="bg-primary bg-opacity-10 text-dark pt-5 pb-4">
+
+        <div class="container">
+
+            <div class="row">
+
+                <!-- FOOTER LOGO -->
+                <div class="col-lg-4 col-md-6 mb-4">
+
+                    <h3 class="fw-bold text-info">
+                        ApotekRaudha
+                    </h3>
+
+                    <p class="small text-secondary mt-3"
+                        style="line-height: 1.8;">
+
+                        ApotekRaudha hadir sebagai solusi kesehatan digital modern
+                        dengan layanan obat lengkap, konsultasi dokter terpercaya,
+                        dan pengiriman cepat untuk keluarga Indonesia.
+
+                    </p>
+
+                    <!-- SOSMED -->
+                    <div class="mt-4">
+
+                        <a href="#"
+                            class="text-info fs-5 me-3">
+
+                            <i class="bi bi-facebook"></i>
+
+                        </a>
+
+                        <a href="https://www.instagram.com/accounts/onetap/"
+                            target="_blank"
+                            class="text-info fs-5 me-3">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="https://wa.me/085338372571"
+                            target="_blank"
+                            class="text-info fs-5 me-3">
+
+                            <i class="bi bi-whatsapp"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- FOOTER MENU -->
+                <div class="col-lg-2 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Menu
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="Produk.html">
+                                Produk
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="promo.html">
+                                Promo
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="konsultasi.html">
+                                Konsultasi
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="kontak.html">
+                                Kontak
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- FOOTER LAYANAN -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Layanan
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-capsule me-2"></i>
+                            Obat Lengkap
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-heart-pulse me-2"></i>
+                            Konsultasi Dokter
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-truck me-2"></i>
+                            Pengiriman Cepat
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-shield-check me-2"></i>
+                            Produk Original
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- FOOTER KONTAK -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Kontak Kami
+                    </h5>
+
+                    <p class="text-secondary small">
+
+                        <i class="bi bi-geo-alt-fill me-2 text-info"></i>
+
+                        Ngada, Nusa Tenggara Timur
+
+                    </p>
+
+                    <p class="text-secondary small">
+
+                        <i class="bi bi-envelope-fill me-2 text-info"></i>
+
+                        apotekraudha@gmail.com
+
+                    </p>
+
+                    <p class="text-secondary small">
+
+                        <i class="bi bi-telephone-fill me-2 text-info"></i>
+
+                        085338372571
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- GARIS -->
+            <hr class="border-secondary">
+
+            <!-- COPYRIGHT -->
+            <div class="text-center">
+
+                <p class="small text-secondary mb-0">
+                    © 2026 ApotekRaudha. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- SCRIPT NAVBAR -->
+    <script>
+
+        window.addEventListener("scroll", function () {
+
+            const navbar = document.querySelector(".navbar-custom");
+
+            if (window.scrollY > 50) {
+
+                navbar.classList.add("navbar-scrolled");
+
+            } else {
+
+                navbar.classList.remove("navbar-scrolled");
+
+            }
+
+        });
+
+    </script>
+
+    <!-- MODAL LOGIN / DAFTAR -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content border-0 rounded-5 overflow-hidden shadow-lg">
+
+                <!-- HEADER -->
+                <div class="modal-header border-0 bg-primary text-white p-4">
+
+                    <div>
+
+                        <h4 class="fw-bold mb-1">
+                            Akses Konsultasi
+                        </h4>
+
+                        <p class="small mb-0 opacity-75">
+                            Silahkan masuk atau daftar terlebih dahulu
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <!-- BODY -->
+                <div class="modal-body p-5 text-center">
+
+                    <!-- ICON -->
+                    <div class="mb-4">
+
+                        <div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center"
+                            style="width:95px; height:95px;">
+
+                            <i class="bi bi-person-lock text-primary"
+                                style="font-size:42px;"></i>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TITLE -->
+                    <h4 class="fw-bold mb-3">
+                        Mulai Konsultasi Sekarang
+                    </h4>
+
+                    <!-- TEXT -->
+                    <p class="text-secondary small mb-4"
+                        style="line-height:1.9;">
+
+                        Untuk menggunakan fitur konsultasi dokter online,
+                        anda perlu masuk ke akun terlebih dahulu atau
+                        membuat akun baru ApotekRaudha.
+
+                    </p>
+
+                    <!-- BUTTON -->
+                    <div class="d-grid gap-3">
+
+                        <!-- BUTTON LOGIN -->
+                        <a href="login.html"
+                            class="btn btn-primary rounded-4 py-3 fw-semibold shadow-sm">
+
+                            <i class="bi bi-box-arrow-in-right me-2"></i>
+
+                            Masuk
+
+                        </a>
+
+                        <!-- BUTTON DAFTAR -->
+                        <a href="daftar.html"
+                            class="btn btn-outline-primary rounded-4 py-3 fw-semibold">
+
+                            <i class="bi bi-person-plus-fill me-2"></i>
+
+                            Daftar Akun
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

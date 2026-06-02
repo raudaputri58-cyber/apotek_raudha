@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Produk | Apotek Raudha</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+        <div class="container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+                <img src="gambar/logoapotek.png" alt="Logo Apotek" class="logo">
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse align-items-center" id="navbarNav">
+
+                <!-- MENU NAVBAR -->
+                <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="Produk.html">Produk</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="promo.html">Promo</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="konsultasi.html">Konsultasi</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+
+                    <li class="nav-item d-flex align-items-center me-lg-5">
+                        <i class="bi bi-cart me-2"></i>
+
+                        <a class="nav-link p-0" href="keranjang.html">
+                            Keranjang
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- BUTTON -->
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+
+                    <!-- MASUK -->
+                    <a href="daftar.html"
+                    class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                        Masuk
+
+                    </a>
+
+                    <!-- DAFTAR -->
+                    <a href="daftar.html"
+                    class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                        Daftar
+
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="bg-primary py-5 mt-5">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- BAGIAN KIRI-->
+                <div class="col-lg-8">
+
+                    <h1 class="text-white fw-bold mb-2"
+                        style="font-size:35px;">
+
+                        Apotek Raudha Shop
+
+                    </h1>
+
+                    <h5 class="text-white fw-normal"
+                        style="font-size:15px;">
+
+                        Solusi Aman dan Terpercaya
+
+                    </h5>
+
+                </div>
+
+                <!-- BAGIAN KANAN -->
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+
+                    <h6 class="text-white mb-3 fw-semibold">
+                        Alamat Pengiriman:
+                    </h6>
+
+                    <button class="btn btn-outline-light rounded-pill px-4 py-1">
+
+                        <i class="bi bi-geo-alt-fill me-1"></i>
+
+                        NGADA, NTT
+
+                        <i class="bi bi-chevron-down ms-1"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- PENCARIAN PRODUK -->
+            <div class="d-flex justify-content-center mt-5">
+
+                <div class="bg-white rounded-3 shadow-sm px-3 py-1"
+                    style="width:90%;">
+
+                    <div class="input-group">
+
+                        <span class="input-group-text bg-white border-0">
+
+                            <i class="bi bi-search"></i>
+
+                        </span>
+
+                        <input type="text"
+                            class="form-control border-0 shadow-none"
+                            placeholder="Cari obat, vitamin, produk kesehatan lainnya"
+                            style="font-size:15px;">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RESEP -->
+    <section class="py-4 bg-white">
+
+        <div class="container">
+
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+
+                        <!-- TEXT -->
+                        <div>
+
+                            <h4 class="fw-bold mb-2"
+                                style="font-size:24px;">
+
+                                Punya Resep Obat?
+
+                            </h4>
+
+                            <p class="text-secondary mb-0"
+                                style="font-size:13px; line-height:24px; max-width:520px;">
+
+                                Upload resep dokter Anda dan beli obat dengan mudah,
+                                cepat, serta aman langsung dari rumah.
+
+                            </p>
+
+                        </div>
+
+                        <button class="btn btn-primary rounded-3 px-4 py-2 fw-semibold"
+                            style="font-size:13px;"
+                            data-bs-toggle="modal"
+                            data-bs-target="#uploadResepModal">
+
+                            Upload Resep
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUK POPULAR -->
+    <section class="py-4 bg-light">
+
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <h5 class="fw-bold mb-0 " style="font-size:16px;">
+                    PRODUK POPULAR
+                </h5>
+
+            </div>
+
+           <!-- WRAPPER SLIDER -->
+            <div class="position-relative">
+
+                <!-- BUTTON KIRI -->
+                <button 
+                    class="btn btn-light shadow rounded-circle position-absolute top-50 start-0 translate-middle-y z-3"
+                    onclick="scrollProduk('obatScroll',-300)"
+                    style="width:45px; height:45px;">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </button>
+
+                <!-- BUTTON KANAN -->
+                <button 
+                    class="btn btn-light shadow rounded-circle position-absolute top-50 end-0 translate-middle-y z-3"
+                    onclick="scrollProduk('obatScroll',300)"
+                    style="width:45px; height:45px;">
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </button>
+
+                <!-- PEMBUNGKUS CARD -->
+                <div 
+                    id="obatScroll"
+                    class="d-flex gap-3 overflow-auto pb-2 px-5"
+                    style="
+                        scroll-behavior:smooth;
+                        scrollbar-width:none;
+                        -ms-overflow-style:none;
+                    ">
+
+                    <!-- CARD 1 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular1.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Lapifed DM sirup 100ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp68.385
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                Chat Dokter
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular2.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Ventolin Nebules 5 Ampul
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp142.899
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                Chat Dokter
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular3.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Panadol Extra 10 Kaplet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp17.608
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular5.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Imboost 10 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp49.715
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular6.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Apialys Sirup 100ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp70.266
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular7.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Tempra Sirup 60ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp60.108
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 7 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular8.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Trameza 10 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp33.550
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                Chat Dokter
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 8 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular4.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Becom Zet 10 Kaplet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp33.974
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--PRODUK OBAT SAKIT KEPALA-->
+    <section class="py-4 bg-light">
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <h5 class="fw-bold mb-0" style="font-size:16px;">
+                    OBAT SAKIT KEPALA
+                </h5>
+
+            </div>
+
+            <!-- WRAPPER SLIDER -->
+            <div class="position-relative overflow-hidden">
+
+                <!-- BUTTON KIRI -->
+                <button
+                    class="btn btn-light shadow rounded-circle position-absolute top-50 translate-middle-y z-3"
+                    onclick="scrollProduk('sakitKepalaScroll',-300)"
+                    style="width:45px; height:45px; left:10px;">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </button>
+
+                <!-- BUTTON KANAN -->
+                <button
+                    class="btn btn-light shadow rounded-circle position-absolute top-50 translate-middle-y z-3"
+                    onclick="scrollProduk('sakitKepalaScroll',300)"
+                    style="width:45px; height:45px; right:10px;">
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </button>
+
+                <!-- WRAPPER CARD -->
+                <div
+                    id="sakitKepalaScroll"
+                    class="d-flex gap-3 overflow-auto pb-2 px-5"
+                    style="
+                        scroll-behavior:smooth;
+                        scrollbar-width:none;
+                        -ms-overflow-style:none;
+                    ">
+
+                    <!-- CARD 1 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/OSK/osk1.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Panadol Extra 10 Kaplet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp17.608
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/OSK/osk2.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Praxion Forte 250mg sirup 60ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp48.309
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/OSK/osk3.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Tempra Sirup 30ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp31.916
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/OSK/osk4.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Pramex 4 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp11.553
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/OSK/osk5.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Bodrex Extra 4 Kaplet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp4.773
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/OSK/osk6.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Vastigo 6mg 10 Kaplet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp29.970
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                Chat Dokter
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--PRODUK vitamin-->
+    <section class="py-4 bg-light">
+
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <h5 class="fw-bold mb-0 " style="font-size:16px;">
+                    VITAMIN
+                </h5>
+
+            </div>
+
+            <!-- PEMBUNGKUS SLIDER -->
+            <div class="position-relative">
+
+                <!-- BUTTON KIRI -->
+                <button 
+                    class="btn btn-light shadow rounded-circle position-absolute top-50 start-0 translate-middle-y z-3"
+                    onclick="scrollProduk('vitaminScroll',-300)"
+                    style="width:45px; height:45px;">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </button>
+
+                <!-- BUTTON KANAN -->
+                <button 
+                    class="btn btn-light shadow rounded-circle position-absolute top-50 end-0 translate-middle-y z-3"
+                    onclick="scrollProduk('vitaminScroll',300)"
+                    style="width:45px; height:45px;">
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </button>
+
+                <!-- PEMBUNGKUS CARD -->
+                <div 
+                    id="vitaminScroll"
+                    class="d-flex gap-3 overflow-auto pb-2 px-5"
+                    style="
+                        scroll-behavior:smooth;
+                        scrollbar-width:none;
+                        -ms-overflow-style:none;
+                    ">
+
+                    <!-- CARD 1 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/vitamin/vitamin1.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Vitacimin Lemon 2 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp13.095
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/vitamin/vitamin2.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Vicee 500 Jeruk 2 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp7.208
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/vitamin/vitamin3.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Cezzvit 10 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp14.608
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/vitamin/vitamin4.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                You-C 1000 Lemon 140 ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp15.529
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/vitamin/vitamin5.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Apialys Sirup 100ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp70.266
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular7.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Tempra Sirup 60ml
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp60.108
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Botol
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 7 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular8.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Trameza 10 Tablet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp33.550
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                Chat Dokter
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARD 8 -->
+                    <div class="card border-0 shadow-sm rounded-4 flex-shrink-0"
+                        style="width:180px;">
+
+                        <div class="p-2 text-center">
+                            <img src="gambar/popular/popular4.png"
+                                class="img-fluid"
+                                style="height:120px; object-fit:contain;"
+                                alt="">
+                        </div>
+
+                        <div class="card-body pt-1 px-2 pb-2">
+
+                            <h6 class="fw-semibold mb-1"
+                                style="font-size:12px; line-height:18px;">
+                                Becom Zet 10 Kaplet
+                            </h6>
+
+                            <div class="fw-bold text-primary mb-2"
+                                style="font-size:14px;">
+                                Rp33.974
+                            </div>
+
+                            <p class="text-secondary mb-2"
+                                style="font-size:10px;">
+                                Per Strip
+                            </p>
+
+                            <button class="btn btn-primary w-100 rounded-3 fw-semibold py-1"
+                                style="font-size:11px;">
+                                + Keranjang
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+     <!-- FOOTER -->
+    <footer class="bg-primary bg-opacity-10 text-dark pt-5 pb-4">
+
+        <div class="container">
+            <div class="row">
+
+                <!-- LOGO & DESKRIPSI -->
+                <div class="col-lg-4 col-md-6 mb-4">
+
+                    <h3 class="fw-bold text-info">
+                        ApotekRaudha
+                    </h3>
+
+                    <p class="small text-secondary mt-3" style="line-height: 1.8;">
+                        ApotekRaudha hadir sebagai solusi kesehatan digital modern
+                        dengan layanan obat lengkap, konsultasi dokter terpercaya,
+                        dan pengiriman cepat untuk keluarga Indonesia.
+                    </p>
+
+                    <!-- SOSIAL MEDIA -->
+                    <div class="mt-4">
+                        <a href="#" class="text-info fs-5 me-3">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/accounts/onetap/" target="_blank" class="text-info fs-5 me-3">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="https://wa.me/085338372571" target="_blank" class="text-info fs-5 me-3">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- MENU -->
+                <div class="col-lg-2 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Menu
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="index.html">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="Produk.html">Produk</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="promo.html">Promo</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="konsultasi.html">Konsultasi</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="kontak.html">Kontak</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- LAYANAN -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Layanan
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-capsule me-2"></i>
+                            Obat Lengkap
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-heart-pulse me-2"></i>
+                            Konsultasi Dokter
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-truck me-2"></i>
+                            Pengiriman Cepat
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-shield-check me-2"></i>
+                            Produk Original
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- KONTAK -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Kontak Kami
+                    </h5>
+
+                    <p class="text-secondary small">
+                        <i class="bi bi-geo-alt-fill me-2 text-info"></i>
+                        Ngada, Nusa Tenggara Timur
+                    </p>
+
+                    <p class="text-secondary small">
+                        <i class="bi bi-envelope-fill me-2 text-info"></i>
+                        apotekraudha@gmail.com
+                    </p>
+
+                    <p class="text-secondary small">
+                        <i class="bi bi-telephone-fill me-2 text-info"></i>
+                        085338372571
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- GARIS -->
+            <hr class="border-secondary">
+
+            <!-- COPYRIGHT -->
+            <div class="text-center">
+
+                <p class="small text-secondary mb-0">
+                    © 2026 ApotekRaudha. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- SCRIPT NAVBAR SCROLL  AGAR TRANSPARAN -->
+    <script>
+
+        window.addEventListener("scroll", function () {
+
+            const navbar = document.querySelector(".navbar-custom");
+
+            if (window.scrollY > 50) {
+
+                navbar.classList.add("navbar-scrolled");
+
+            } else {
+
+                navbar.classList.remove("navbar-scrolled");
+
+            }
+
+        });
+
+    </script>
+
+    <!-- MODAL UPLOAD RESEP -->
+    <div class="modal fade" id="uploadResepModal" tabindex="-1">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content border-0 rounded-5 overflow-hidden shadow-lg">
+
+                <!-- HEADER -->
+                <div class="bg-primary text-white text-center p-4">
+
+                    <i class="bi bi-file-earmark-medical-fill fs-1"></i>
+
+                    <h4 class="fw-bold mt-3 mb-1">
+                        Upload Resep Dokter
+                    </h4>
+
+                    <p class="small mb-0 opacity-75">
+                        Upload foto resep dengan jelas dan mudah
+                    </p>
+
+                </div>
+
+                <!-- BODY -->
+                <div class="p-4">
+
+                    <!-- INPUT FILE -->
+                    <div class="mb-4">
+
+                        <label class="form-label fw-semibold small mb-2">
+                            Pilih Foto Resep
+                        </label>
+
+                        <input type="file"
+                            class="form-control rounded-4 py-2">
+
+                    </div>
+
+                    <!-- CATATAN -->
+                    <div class="bg-light rounded-4 p-3 small text-secondary mb-4">
+
+                        <i class="bi bi-info-circle-fill me-2 text-primary"></i>
+
+                        Pastikan foto resep terlihat jelas agar proses
+                        verifikasi lebih cepat.
+
+                    </div>
+
+                    <!-- BUTTON -->
+                    <div class="d-grid gap-2">
+
+                        <button class="btn btn-primary rounded-4 py-3 fw-semibold">
+
+                            Upload Sekarang
+
+                        </button>
+
+                        <button type="button"
+                            class="btn btn-light border rounded-4 py-3 fw-semibold"
+                            data-bs-dismiss="modal">
+
+                            Batal
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang | Apotek Raudha</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-light"
+    style="font-family:'Plus Jakarta Sans', sans-serif;">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+
+            <div class="container">
+                <!-- LOGO -->
+                <a class="navbar-brand" href="#">
+
+                    <img src="gambar/logoapotek.png"
+                        alt="Logo Apotek"
+                        class="logo">
+
+                </a>
+                <!-- TOGGLER BUTTON -->
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+                
+                <!-- COLLAPSE MENU -->
+                <div class="collapse navbar-collapse align-items-center"
+                    id="navbarNav">
+
+                    <!-- NAVBAR MENU -->
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                        <!-- HOME -->
+                        <li class="nav-item me-lg-4">
+
+                            <a class="nav-link" href="index.html">
+                                Home
+                            </a>
+
+                        </li>
+
+                        <!-- PRODUK -->
+                        <li class="nav-item me-lg-4">
+
+                            <a class="nav-link" href="Produk.html">
+                                Produk
+                            </a>
+
+                        </li>
+
+                        <!-- PROMO -->
+                        <li class="nav-item me-lg-4">
+
+                            <a class="nav-link" href="promo.html">
+                                Promo
+                            </a>
+
+                        </li>
+
+                        <!-- KONSULTASI -->
+                        <li class="nav-item me-lg-4">
+
+                            <a class="nav-link" href="konsultasi.html">
+                                Konsultasi
+                            </a>
+
+                        </li>
+
+                        <!-- KONTAK -->
+                        <li class="nav-item me-lg-4">
+
+                            <a class="nav-link" href="kontak.html">
+                                Kontak
+                            </a>
+
+                        </li>
+
+                        <!-- KERANJANG -->
+                        <li class="nav-item d-flex align-items-center me-lg-5">
+
+                            <i class="bi bi-cart me-2"></i>
+
+                            <a class="nav-link p-0"
+                                href="keranjang.html">
+
+                                Keranjang
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+                    <!-- BUTTON AREA -->
+                    <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+
+                        <!-- BUTTON MASUK -->
+                        <a href="daftar.html"
+                            class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                            Masuk
+
+                        </a>
+
+                        <!-- BUTTON DAFTAR -->
+                        <a href="daftar.html"
+                            class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                            Daftar
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        
+    <!-- HERO KERANJANG -->
+    <section class="pt-5 mt-5 pb-4 bg-primary bg-opacity-10">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-8">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill mb-3">
+                        Keranjang Belanja
+                    </span>
+
+                    <h2 class="fw-bold">
+                        Produk Pilihan Anda
+                    </h2>
+
+                    <p class="text-secondary mb-0">
+                        Periksa kembali produk kesehatan yang telah Anda pilih sebelum melanjutkan ke pembayaran.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+
+                    <div class="d-inline-block bg-white shadow-sm rounded-4 px-4 py-3">
+
+                        <h4 class="fw-bold text-primary mb-0">
+                            2 Produk
+                        </h4>
+
+                        <small class="text-muted">
+                            Dalam Keranjang
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KONTEN KERANJANG -->
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- DAFTAR PRODUK -->
+                <div class="col-lg-8">
+
+                    <!-- PRODUK 1 -->
+                    <div class="card border-0 shadow-sm rounded-4 mb-4">
+
+                        <div class="card-body p-4">
+
+                            <div class="row align-items-center">
+
+                                <div class="col-md-2 text-center">
+
+                                    <img src="gambar/popular/popular8.png"
+                                        class="img-fluid rounded-4"
+                                        alt="">
+
+                                </div>
+
+                                <div class="col-md-5 mt-3 mt-md-0">
+
+                                    <span class="badge bg-success-subtle text-success mb-2">
+                                        Tersedia
+                                    </span>
+
+                                    <h6 class="fw-bold mb-1">
+                                        Trameza 10 Tablet
+                                    </h6>
+
+                                    <small class="text-secondary">
+                                        Obat Demam & Nyeri
+                                    </small>
+
+                                </div>
+
+                                <div class="col-md-2 mt-3 mt-md-0">
+
+                                    <input type="number"
+                                        class="form-control rounded-3"
+                                        value="1">
+
+                                </div>
+
+                                <div class="col-md-2 mt-3 mt-md-0">
+
+                                    <h6 class="fw-bold text-primary mb-0">
+                                        Rp15.000
+                                    </h6>
+
+                                </div>
+
+                                <div class="col-md-1 text-end">
+
+                                    <button class="btn btn-light border rounded-circle">
+
+                                        <i class="bi bi-trash text-danger"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- PRODUK 2 -->
+                    <div class="card border-0 shadow-sm rounded-4 mb-4">
+
+                        <div class="card-body p-4">
+
+                            <div class="row align-items-center">
+
+                                <div class="col-md-2 text-center">
+
+                                    <img src="gambar/vitamin/vitamin2.png"
+                                        class="img-fluid rounded-4"
+                                        alt="">
+
+                                </div>
+
+                                <div class="col-md-5 mt-3 mt-md-0">
+
+                                    <span class="badge bg-success-subtle text-success mb-2">
+                                        Tersedia
+                                    </span>
+
+                                    <h6 class="fw-bold mb-1">
+                                        Vicee 500 Jeruk 2 Tablet
+                                    </h6>
+
+                                    <small class="text-secondary">
+                                        Suplemen Kesehatan
+                                    </small>
+
+                                </div>
+
+                                <div class="col-md-2 mt-3 mt-md-0">
+
+                                    <input type="number"
+                                        class="form-control rounded-3"
+                                        value="2">
+
+                                </div>
+
+                                <div class="col-md-2 mt-3 mt-md-0">
+
+                                    <h6 class="fw-bold text-primary mb-0">
+                                        Rp50.000
+                                    </h6>
+
+                                </div>
+
+                                <div class="col-md-1 text-end">
+
+                                    <button class="btn btn-light border rounded-circle">
+
+                                        <i class="bi bi-trash text-danger"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TOMBOL -->
+                    <div class="d-flex flex-wrap gap-3">
+
+                        <a href="Produk.html"
+                            class="btn btn-outline-primary rounded-pill px-4">
+
+                            <i class="bi bi-arrow-left me-2"></i>
+                            Lanjut Belanja
+
+                        </a>
+
+                        <button class="btn btn-outline-danger rounded-pill px-4">
+
+                            <i class="bi bi-trash3 me-2"></i>
+                            Hapus Semua
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- RINGKASAN -->
+                <div class="col-lg-4">
+
+                    <div class="card border-0 shadow rounded-4">
+
+                        <div class="card-body p-4">
+
+                            <h5 class="fw-bold mb-4">
+                                Ringkasan Pesanan
+                            </h5>
+
+                            <div class="d-flex justify-content-between mb-3">
+
+                                <span class="text-secondary">
+                                    Subtotal
+                                </span>
+
+                                <strong>
+                                    Rp115.000
+                                </strong>
+
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-3">
+
+                                <span class="text-secondary">
+                                    Ongkir
+                                </span>
+
+                                <strong>
+                                    Gratis
+                                </strong>
+
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-3">
+
+                                <span class="text-secondary">
+                                    Diskon
+                                </span>
+
+                                <strong class="text-success">
+                                    -Rp5.000
+                                </strong>
+
+                            </div>
+
+                            <hr>
+
+                            <div class="d-flex justify-content-between mb-4">
+
+                                <h5 class="fw-bold">
+                                    Total
+                                </h5>
+
+                                <h4 class="fw-bold text-primary">
+                                    Rp110.000
+                                </h4>
+
+                            </div>
+
+                            <div class="mb-4">
+
+                                <label class="form-label fw-semibold">
+                                    Voucher Promo
+                                </label>
+
+                                <div class="input-group">
+
+                                    <input type="text"
+                                        class="form-control"
+                                        placeholder="Masukkan kode voucher">
+
+                                    <button class="btn btn-primary">
+                                        Gunakan
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <button class="btn btn-primary w-100 py-3 rounded-3 fw-semibold">
+
+                                <i class="bi bi-shield-check me-2"></i>
+                                Lanjut ke Pembayaran
+
+                            </button>
+
+                            <div class="text-center mt-3">
+
+                                <small class="text-secondary">
+
+                                    <i class="bi bi-lock-fill me-1"></i>
+                                    Transaksi aman & terenkripsi
+
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-primary bg-opacity-10 text-dark pt-5 pb-4">
+
+            <div class="container">
+
+                <div class="row">
+                    <!-- LOGO & DESKRIPSI -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+
+                        <h3 class="fw-bold text-info">
+                            ApotekRaudha
+                        </h3>
+
+                        <p class="small text-secondary mt-3"
+                            style="line-height: 1.8;">
+
+                            ApotekRaudha hadir sebagai solusi kesehatan digital modern
+                            dengan layanan obat lengkap, konsultasi dokter terpercaya,
+                            dan pengiriman cepat untuk keluarga Indonesia.
+
+                        </p>
+
+                        <!-- SOCIAL MEDIA -->
+                        <div class="mt-4">
+
+                            <!-- FACEBOOK -->
+                            <a href="#"
+                                class="text-info fs-5 me-3">
+
+                                <i class="bi bi-facebook"></i>
+
+                            </a>
+
+                            <!-- INSTAGRAM -->
+                            <a href="https://www.instagram.com/accounts/onetap/"
+                                target="_blank"
+                                class="text-info fs-5 me-3">
+
+                                <i class="bi bi-instagram"></i>
+
+                            </a>
+
+                            <!-- WHATSAPP -->
+                            <a href="https://wa.me/085338372571"
+                                target="_blank"
+                                class="text-info fs-5 me-3">
+
+                                <i class="bi bi-whatsapp"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- MENU -->
+                    <div class="col-lg-2 col-md-6 mb-4">
+
+                        <h5 class="fw-bold text-info mb-4">
+                            Menu
+                        </h5>
+
+                        <ul class="list-unstyled">
+
+                            <li class="mb-2">
+                                <a class="nav-link text-secondary"
+                                    href="index.html">
+
+                                    Home
+
+                                </a>
+                            </li>
+
+                            <li class="mb-2">
+                                <a class="nav-link text-secondary"
+                                    href="Produk.html">
+
+                                    Produk
+
+                                </a>
+                            </li>
+
+                            <li class="mb-2">
+                                <a class="nav-link text-secondary"
+                                    href="promo.html">
+
+                                    Promo
+
+                                </a>
+                            </li>
+
+                            <li class="mb-2">
+                                <a class="nav-link text-secondary"
+                                    href="konsultasi.html">
+
+                                    Konsultasi
+
+                                </a>
+                            </li>
+
+                            <li class="mb-2">
+                                <a class="nav-link text-secondary"
+                                    href="kontak.html">
+
+                                    Kontak
+
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- LAYANAN -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+
+                        <h5 class="fw-bold text-info mb-4">
+                            Layanan
+                        </h5>
+
+                        <ul class="list-unstyled">
+
+                            <li class="mb-2 text-secondary">
+
+                                <i class="bi bi-capsule me-2"></i>
+                                Obat Lengkap
+
+                            </li>
+
+                            <li class="mb-2 text-secondary">
+
+                                <i class="bi bi-heart-pulse me-2"></i>
+                                Konsultasi Dokter
+
+                            </li>
+
+                            <li class="mb-2 text-secondary">
+
+                                <i class="bi bi-truck me-2"></i>
+                                Pengiriman Cepat
+
+                            </li>
+
+                            <li class="mb-2 text-secondary">
+
+                                <i class="bi bi-shield-check me-2"></i>
+                                Produk Original
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- KONTAK -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+
+                        <h5 class="fw-bold text-info mb-4">
+                            Kontak Kami
+                        </h5>
+
+                        <p class="text-secondary small">
+
+                            <i class="bi bi-geo-alt-fill me-2 text-info"></i>
+                            Ngada, Nusa Tenggara Timur
+
+                        </p>
+
+                        <p class="text-secondary small">
+
+                            <i class="bi bi-envelope-fill me-2 text-info"></i>
+                            apotekraudha@gmail.com
+
+                        </p>
+
+                        <p class="text-secondary small">
+
+                            <i class="bi bi-telephone-fill me-2 text-info"></i>
+                            085338372571
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GARIS -->
+                <hr class="border-secondary">
+                <!-- COPYRIGHT -->
+                <div class="text-center">
+
+                    <p class="small text-secondary mb-0">
+
+                        © 2026 ApotekRaudha. All Rights Reserved.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+    </footer>
+
+    <!-- SCRIPT NAVBAR SCROLL -->
+    <script>
+
+            window.addEventListener("scroll", function () {
+
+                const navbar = document.querySelector(".navbar-custom");
+
+                if (window.scrollY > 50) {
+
+                    navbar.classList.add("navbar-scrolled");
+
+                } else {
+
+                    navbar.classList.remove("navbar-scrolled");
+
+                }
+
+            });
+
+    </script>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

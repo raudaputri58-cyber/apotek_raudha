@@ -1,0 +1,61 @@
+/* BODY Memberi jarak*/
+body {
+    padding-top: 90px;
+}
+
+
+/* BACKGROUND UTAMA  */
+
+.main-color {
+    background-color: white !important;
+}
+
+
+/* NAVBAR DEFAULT (Navbar transparan saat halaman berada di atas) */
+
+.navbar-custom {
+    background: transparent;
+    transition: 0.4s ease;
+}
+
+
+/* NAVBAR SAAT SCROLL */
+.navbar-scrolled {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+
+/* MENU NAVBAR */
+
+.navbar-nav .nav-link {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: black;
+}
+
+
+/* HOVER MENU NAVBAR (Warna menu berubah saat cursor diarahkan ke menu) */
+
+.nav-link:hover {
+    color: rgb(91, 192, 190);
+}
+
+
+/* LOGO APOTEK (Mengatur ukuran logo pada navbar) */
+
+.logo {
+    width: 130px;
+    height: 110px;
+}
+
+
+/* GRADIENT TEXT (Memberikan efek teks gradasi*/
+
+.gradient-text {
+    background: linear-gradient(to right, #2497fb, #46f2fb);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}

@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Konsultasi | Apotek Raudha</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+        <div class="container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+                <img src="gambar/logoapotek.png" alt="Logo Apotek" class="logo">
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse align-items-center" id="navbarNav">
+
+                <!-- MENU NAVBAR -->
+                <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="Produk.html">Produk</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="promo.html">Promo</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="konsultasi.html">Konsultasi</a>
+                    </li>
+
+                    <li class="nav-item me-lg-4">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+
+                    <li class="nav-item d-flex align-items-center me-lg-5">
+                        <i class="bi bi-cart me-2"></i>
+
+                        <a class="nav-link p-0" href="keranjang.html">
+                            Keranjang
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- BUTTON -->
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+
+                    <!-- MASUK -->
+                    <a href="daftar.html"
+                    class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                        Masuk
+
+                    </a>
+
+                    <!-- DAFTAR -->
+                    <a href="daftar.html"
+                    class="btn btn-primary text-white fw-semibold px-4 py-2 rounded-4 shadow-sm">
+
+                        Daftar
+
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!-- HERO -->
+    <section class="py-4 bg-light" style="margin-top:75px;">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <!-- KIRI-->
+                <div class="col-lg-6">
+
+                    <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-3">
+
+                        Konsultasi Premium
+
+                    </span>
+
+                    <h1 class="fw-bold text-dark mb-3"
+                        style="font-size:48px; line-height:65px;">
+
+                        Konsultasi
+                        Dokter Online
+                        <span class="text-primary">
+                            Berbayar
+                        </span>
+
+                    </h1>
+
+                    <p class="text-secondary mb-4"
+                        style="font-size:15px; line-height:30px; max-width:520px;">
+
+                        Dapatkan layanan konsultasi kesehatan profesional
+                        dengan dokter terpercaya secara online
+                        kapan saja dan di mana saja.
+
+                    </p>
+
+                    <div class="d-flex gap-3 flex-wrap">
+
+                       <button class="btn btn-primary rounded-pill px-4 py-3 fw-semibold"
+                            style="font-size:13px;"
+                            data-bs-toggle="modal"
+                            data-bs-target="#chatModal">
+
+                            Mulai Konsultasi
+
+                        </button>
+
+                        <a href="#paket-konsultasi"
+                            class="btn btn-outline-primary rounded-pill px-4 py-3 fw-semibold"
+                            style="font-size:13px;">
+
+                            Lihat Paket
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- KANAN -->
+                <div class="col-lg-6">
+
+                    <div class="bg-primary text-white rounded-5 p-5 shadow-lg position-relative overflow-hidden">
+
+                        <!-- BULAT -->
+                        <div class="position-absolute top-0 end-0 bg-white bg-opacity-10 rounded-circle"
+                            style="width:220px; height:220px; margin-top:-80px; margin-right:-80px;">
+                        </div>
+
+                        <small class="opacity-75"
+                            style="letter-spacing:2px;">
+
+                            KONSULTASI TERPERCAYA
+
+                        </small>
+
+                        <h2 class="fw-bold mt-3 mb-3"
+                            style="font-size:38px;">
+
+                            Mulai Dari
+                            Rp25.000
+
+                        </h2>
+
+                        <p class="opacity-75 mb-4"
+                            style="font-size:14px; line-height:28px; max-width:400px;">
+
+                            Konsultasi langsung dengan dokter umum
+                            dan apoteker profesional dengan respon cepat.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PAKET -->
+    <section id="paket-konsultasi" class="py-5">
+
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="text-center mb-5">
+
+                <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-3">
+
+                    Paket Premium
+
+                </span>
+
+                <h2 class="fw-bold mb-3"
+                    style="font-size:36px;">
+
+                    Paket Konsultasi
+
+                </h2>
+
+                <p class="text-secondary"
+                    style="font-size:14px;">
+
+                    Pilih paket konsultasi sesuai kebutuhan kesehatan Anda
+
+                </p>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card border-0 rounded-5 shadow-sm h-100">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge bg-light text-primary border rounded-pill px-3 py-2 mb-4">
+
+                                Basic
+
+                            </span>
+
+                            <h3 class="fw-bold mb-2">
+
+                                Rp25K
+
+                            </h3>
+
+                            <p class="text-secondary mb-4"
+                                style="font-size:13px;">
+
+                                Konsultasi dokter umum selama 15 menit.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-4">
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill text-primary me-2"></i>
+                                    Chat dokter online
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill text-primary me-2"></i>
+                                    Respon cepat
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill text-primary me-2"></i>
+                                    Konsultasi ringan
+                                </li>
+
+                            </ul>
+
+                            <button class="btn btn-primary rounded-pill w-100 py-3 fw-semibold">
+
+                                Pilih Paket
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card border-0 rounded-5 shadow-lg h-100 bg-primary text-white">
+
+                        <div class="card-body p-4">
+
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+
+                                <span class="badge bg-white text-primary rounded-pill px-3 py-2">
+
+                                    Premium
+
+                                </span>
+
+                                <span class="badge bg-warning text-dark rounded-pill">
+
+                                    Best Seller
+
+                                </span>
+
+                            </div>
+
+                            <h3 class="fw-bold mb-2">
+
+                                Rp50K
+
+                            </h3>
+
+                            <p class="opacity-75 mb-4"
+                                style="font-size:13px;">
+
+                                Konsultasi lengkap dengan dokter pilihan.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-4">
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill me-2"></i>
+                                    Video call dokter
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill me-2"></i>
+                                    Prioritas respon
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill me-2"></i>
+                                    Rekomendasi obat
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill me-2"></i>
+                                    Konsultasi lebih lama
+                                </li>
+
+                            </ul>
+
+                            <button class="btn btn-light text-primary rounded-pill w-100 py-3 fw-semibold">
+
+                                Pilih Paket
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card border-0 rounded-5 shadow-sm h-100">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge bg-light text-success border rounded-pill px-3 py-2 mb-4">
+
+                                Family
+
+                            </span>
+
+                            <h3 class="fw-bold mb-2">
+
+                                Rp90K
+
+                            </h3>
+
+                            <p class="text-secondary mb-4"
+                                style="font-size:13px;">
+
+                                Konsultasi keluarga hingga 4 anggota.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-4">
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    Konsultasi keluarga
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    Dokter prioritas
+                                </li>
+
+                                <li class="mb-3">
+                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                    Riwayat konsultasi
+                                </li>
+
+                            </ul>
+
+                            <button class="btn btn-success rounded-pill w-100 py-3 fw-semibold">
+
+                                Pilih Paket
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DOKTER -->
+    <section class="pb-5">
+
+        <div class="container">
+
+            <div class="bg-white rounded-5 shadow-sm p-5">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-8">
+
+                        <span class="badge bg-success-subtle text-success rounded-pill px-3 py-2 mb-3">
+
+                            Dokter Profesional
+
+                        </span>
+
+                        <h2 class="fw-bold mb-3"
+                            style="font-size:34px; line-height:50px;">
+
+                            Konsultasi Aman
+                            dan Nyaman Bersama
+                            Dokter Terpercaya
+
+                        </h2>
+
+                        <p class="text-secondary mb-0"
+                            style="font-size:14px; line-height:28px; max-width:600px;">
+
+                            Semua dokter telah terverifikasi dan siap membantu
+                            kebutuhan kesehatan Anda secara profesional.
+
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+
+                        <button class="btn btn-primary rounded-pill px-5 py-3 fw-semibold"
+                            data-bs-toggle="modal"
+                            data-bs-target="#chatModal">
+
+                            Mulai Chat
+
+                        </button>
+                     </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="pb-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="fw-bold mb-3">
+                    Apa Kata Mereka?
+                </h2>
+
+                <p class="text-secondary">
+                    Pengalaman pasien setelah menggunakan layanan ApotekRaudha
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- TESTI 1 -->
+                <div class="col-lg-4">
+
+                    <div class="bg-white rounded-5 shadow-sm p-4 h-100">
+
+                        <div class="mb-3 text-warning">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                        </div>
+
+                        <p class="text-secondary"
+                            style="line-height:28px;">
+
+                            “Pelayanannya cepat dan dokternya sangat ramah.
+                            Sangat membantu ketika butuh konsultasi mendadak.”
+
+                        </p>
+
+                        <h6 class="fw-bold mb-0 mt-4">
+                            Maria
+                        </h6>
+
+                    </div>
+
+                </div>
+
+                <!-- TESTI 2 -->
+                <div class="col-lg-4">
+
+                    <div class="bg-white rounded-5 shadow-sm p-4 h-100">
+
+                        <div class="mb-3 text-warning">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                        </div>
+
+                        <p class="text-secondary"
+                            style="line-height:28px;">
+
+                            “Harga konsultasinya terjangkau dan respon dokternya cepat.
+                            Sangat recommended.”
+
+                        </p>
+
+                        <h6 class="fw-bold mb-0 mt-4">
+                            Andi
+                        </h6>
+
+                    </div>
+
+                </div>
+
+                <!-- TESTI 3 -->
+                <div class="col-lg-4">
+
+                    <div class="bg-white rounded-5 shadow-sm p-4 h-100">
+
+                        <div class="mb-3 text-warning">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                        </div>
+
+                        <p class="text-secondary"
+                            style="line-height:28px;">
+
+                            “Tampilan websitenya nyaman dan proses konsultasi sangat mudah digunakan.”
+
+                        </p>
+
+                        <h6 class="fw-bold mb-0 mt-4">
+                            Citra
+                        </h6>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary bg-opacity-10 text-dark pt-5 pb-4">
+
+        <div class="container">
+            <div class="row">
+
+                <!-- LOGO & DESKRIPSI -->
+                <div class="col-lg-4 col-md-6 mb-4">
+
+                    <h3 class="fw-bold text-info">
+                        ApotekRaudha
+                    </h3>
+
+                    <p class="small text-secondary mt-3" style="line-height: 1.8;">
+                        ApotekRaudha hadir sebagai solusi kesehatan digital modern
+                        dengan layanan obat lengkap, konsultasi dokter terpercaya,
+                        dan pengiriman cepat untuk keluarga Indonesia.
+                    </p>
+
+                    <!-- SOSIAL MEDIA -->
+                    <div class="mt-4">
+                        <a href="#" class="text-info fs-5 me-3">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/accounts/onetap/" target="_blank" class="text-info fs-5 me-3">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="https://wa.me/085338372571" target="_blank" class="text-info fs-5 me-3">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- MENU -->
+                <div class="col-lg-2 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Menu
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="index.html">Home</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="Produk.html">Produk</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="promo.html">Promo</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="konsultasi.html">Konsultasi</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a class="nav-link text-secondary" href="kontak.html">kontak</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- LAYANAN -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Layanan
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-capsule me-2"></i>
+                            Obat Lengkap
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-heart-pulse me-2"></i>
+                            Konsultasi Dokter
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-truck me-2"></i>
+                            Pengiriman Cepat
+                        </li>
+
+                        <li class="mb-2 text-secondary">
+                            <i class="bi bi-shield-check me-2"></i>
+                            Produk Original
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- KONTAK -->
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <h5 class="fw-bold text-info mb-4">
+                        Kontak Kami
+                    </h5>
+
+                    <p class="text-secondary small">
+                        <i class="bi bi-geo-alt-fill me-2 text-info"></i>
+                        Ngada, Nusa Tenggara Timur
+                    </p>
+
+                    <p class="text-secondary small">
+                        <i class="bi bi-envelope-fill me-2 text-info"></i>
+                        apotekraudha@gmail.com
+                    </p>
+
+                    <p class="text-secondary small">
+                        <i class="bi bi-telephone-fill me-2 text-info"></i>
+                        085338372571
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- GARIS -->
+            <hr class="border-secondary">
+
+            <!-- COPYRIGHT -->
+            <div class="text-center">
+
+                <p class="small text-secondary mb-0">
+                    © 2026 ApotekRaudha. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+
+        window.addEventListener("scroll", function () {
+
+            const navbar = document.querySelector(".navbar-custom");
+
+            if (window.scrollY > 50) {
+
+                navbar.classList.add("navbar-scrolled");
+
+            } else {
+
+                navbar.classList.remove("navbar-scrolled");
+
+            }
+
+        });
+
+    </script>
+
+    <!-- MODAL CHAT KONSULTASI -->
+    <div class="modal fade" id="chatModal" tabindex="-1" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content border-0 rounded-5 overflow-hidden shadow-lg">
+
+                <!-- HEADER -->
+                <div class="bg-primary text-white p-4">
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+                        <div>
+
+                            <span class="badge bg-white text-primary rounded-pill px-3 py-2 mb-2">
+                                Konsultasi Premium
+                            </span>
+
+                            <h4 class="fw-bold mb-1">
+                                Chat Dengan Dokter
+                            </h4>
+
+                            <p class="mb-0 opacity-75"
+                                style="font-size:13px;">
+
+                                Konsultasi aman, nyaman, dan cepat
+
+                            </p>
+
+                        </div>
+
+                        <button type="button"
+                            class="btn-close btn-close-white"
+                            data-bs-dismiss="modal">
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- BODY -->
+                <div class="modal-body bg-light p-4">
+
+                    <div class="row g-4">
+
+                        <!-- DOKTER -->
+                        <div class="col-lg-5">
+
+                            <div class="bg-white rounded-5 shadow-sm p-4 h-100">
+
+                                <div class="text-center">
+
+                                    <img src="https://cdn-icons-png.flaticon.com/512/387/387569.png"
+                                        class="rounded-circle mb-3"
+                                        style="width:95px; height:95px; object-fit:cover;">
+
+                                    <h5 class="fw-bold mb-1">
+                                        dr. Maria Angelina
+                                    </h5>
+
+                                    <p class="text-secondary mb-3"
+                                        style="font-size:13px;">
+
+                                        Dokter Umum Profesional
+
+                                    </p>
+
+                                    <span class="badge bg-success-subtle text-success rounded-pill px-3 py-2">
+
+                                        Online Sekarang
+
+                                    </span>
+
+                                </div>
+
+                                <hr>
+
+                                <div class="small text-secondary">
+
+                                    <div class="d-flex mb-3">
+
+                                        <i class="bi bi-patch-check-fill text-primary me-2"></i>
+
+                                        Dokter telah terverifikasi resmi
+
+                                    </div>
+
+                                    <div class="d-flex mb-3">
+
+                                        <i class="bi bi-clock-fill text-primary me-2"></i>
+
+                                        Respon cepat kurang dari 5 menit
+
+                                    </div>
+
+                                    <div class="d-flex">
+
+                                        <i class="bi bi-shield-check text-primary me-2"></i>
+
+                                        Privasi konsultasi terjamin aman
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- FORM -->
+                        <div class="col-lg-7">
+
+                            <div class="bg-white rounded-5 shadow-sm p-4">
+
+                                <h5 class="fw-bold mb-4">
+                                    Isi Data Konsultasi
+                                </h5>
+
+                                <!-- NAMA -->
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold"
+                                        style="font-size:13px;">
+
+                                        Nama Lengkap
+
+                                    </label>
+
+                                    <input type="text"
+                                        class="form-control rounded-pill py-3"
+                                        placeholder="Masukkan nama lengkap">
+
+                                </div>
+
+                                <!-- EMAIL -->
+                                <div class="mb-3">
+
+                                    <label class="form-label fw-semibold"
+                                        style="font-size:13px;">
+
+                                        Email
+
+                                    </label>
+
+                                    <input type="email"
+                                        class="form-control rounded-pill py-3"
+                                        placeholder="Masukkan email">
+
+                                </div>
+
+                                <!-- KELUHAN -->
+                                <div class="mb-4">
+
+                                    <label class="form-label fw-semibold"
+                                        style="font-size:13px;">
+
+                                        Keluhan
+
+                                    </label>
+
+                                    <textarea class="form-control rounded-4"
+                                        rows="5"
+                                        placeholder="Tuliskan keluhan kesehatan Anda"></textarea>
+
+                                </div>
+
+                                <!-- BUTTON -->
+                                <button class="btn btn-primary rounded-pill w-100 py-3 fw-semibold"
+                                    style="font-size:13px;"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#paymentModal"
+                                    data-bs-dismiss="modal">
+
+                                    Lanjut Pembayaran
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--MODAL PEMBAYARAN -->
+    <div class="modal fade" id="paymentModal" tabindex="-1" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content border-0 rounded-5 overflow-hidden shadow-lg">
+
+                <!-- HEADER -->
+                <div class="bg-primary text-white p-4 text-center">
+
+                    <div class="mb-3">
+
+                        <i class="bi bi-credit-card-2-front-fill"
+                            style="font-size:40px;"></i>
+
+                    </div>
+
+                    <h4 class="fw-bold mb-2">
+                        Pembayaran Konsultasi
+                    </h4>
+
+                    <p class="mb-0 opacity-75"
+                        style="font-size:13px;">
+
+                        Selesaikan pembayaran untuk memulai konsultasi
+
+                    </p>
+
+                </div>
+
+                <!-- BODY -->
+                <div class="modal-body bg-light p-4">
+
+                    <div class="bg-white rounded-5 shadow-sm p-4">
+
+                        <!-- DETAIL -->
+                        <div class="border rounded-4 p-3 mb-4">
+
+                            <div class="d-flex justify-content-between mb-3">
+
+                                <span class="text-secondary"
+                                    style="font-size:13px;">
+
+                                    Paket Konsultasi
+
+                                </span>
+
+                                <span class="fw-semibold"
+                                    style="font-size:13px;">
+
+                                    Premium
+
+                                </span>
+
+                            </div>
+
+                            <div class="d-flex justify-content-between mb-3">
+
+                                <span class="text-secondary"
+                                    style="font-size:13px;">
+
+                                    Biaya Dokter
+
+                                </span>
+
+                                <span class="fw-semibold"
+                                    style="font-size:13px;">
+
+                                    Rp25.000
+
+                                </span>
+
+                            </div>
+
+                            <div class="d-flex justify-content-between">
+
+                                <span class="text-secondary"
+                                    style="font-size:13px;">
+
+                                    Biaya Admin
+
+                                </span>
+
+                                <span class="fw-semibold"
+                                    style="font-size:13px;">
+
+                                    Rp2.000
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- TOTAL -->
+                        <div class="bg-primary bg-opacity-10 rounded-4 p-3 mb-4">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <span class="text-secondary"
+                                    style="font-size:13px;">
+
+                                    Total Pembayaran
+
+                                </span>
+
+                                <h5 class="fw-bold text-primary mb-0">
+
+                                    Rp27.000
+
+                                </h5>
+
+                            </div>
+
+                        </div>
+
+                        <!-- METODE -->
+                        <div class="mb-4">
+
+                            <label class="form-label fw-semibold"
+                                style="font-size:13px;">
+
+                                Pilih Metode Pembayaran
+
+                            </label>
+
+                            <select class="form-select rounded-pill py-3"
+                                style="font-size:13px;">
+
+                                <option>Transfer Bank</option>
+                                <option>DANA</option>
+                                <option>OVO</option>
+                                <option>GoPay</option>
+                                <option>ShopeePay</option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- INFO -->
+                        <div class="bg-light border rounded-4 p-3 mb-4">
+
+                            <div class="d-flex">
+
+                                <i class="bi bi-shield-lock-fill text-primary me-2"></i>
+
+                                <p class="text-secondary mb-0"
+                                    style="font-size:12px; line-height:22px;">
+
+                                    Pembayaran terenkripsi dan aman.
+                                    Setelah pembayaran berhasil,
+                                    Anda akan langsung masuk ke ruang chat dokter.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- BUTTON -->
+                        <button class="btn btn-primary rounded-pill w-100 py-3 fw-semibold"
+                            style="font-size:13px;">
+
+                            Bayar Sekarang
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
